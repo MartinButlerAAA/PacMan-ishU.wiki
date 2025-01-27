@@ -42,6 +42,6 @@ direction	is UP, DOWN, LEFT, RIGHT (or 0 for default to right).
 
 All of the images used to draw the PacMan-ish screen are 32-bit x 32-bit. The size being set by constants SQX and SQY in the Draw.h header file. The direction parameter allows PacMan to face in the direction of movement.
 
-The header files (/Source/Images/Images.h) containing the images were created using a ProcessBmp tool. I wrote this tool to take a 24-bit .bmp file as input and creates a .h file with a 2-dimensional array of the pixel colours, in the correct format for the Wii U (see [MartinButlerAAA/ProcessBmp: Process a bitmap image to a C header file for use on the Wii U.](https://github.com/MartinButlerAAA/ProcessBmp)). This approach means that all images can be built into the program, rather than organising folders of images to be loaded on program start-up.
+The header files (/Source/Images/Images.h) containing the images were created using a ProcessBmp tool. I wrote this tool to take a 24-bit .bmp file as input and creates a .h file with a 2-dimensional array of the pixel colours, in the correct format for the Wii U (see [ProcessBmp](https://github.com/MartinButlerAAA/ProcessBmp)). This approach means that all images can be built into the program, rather than organising folders of images to be loaded on program start-up.
 
 Next page [Sound](https://github.com/MartinButlerAAA/PacMan-ishU/wiki/Sound)
