@@ -1,6 +1,6 @@
 # OSScreen
 
-I found that it was best to use WHBProcInit() and  WHBLogConsoleInit() to initialise the screen. Some code examples I found included allocating memory for the screens within the program, however I had some odd behaviour with some interaction between the screens I was updating and log console. I therefore found it easier to call these two functions for initialisation and use the OSScreen functions (OSScreenClearBufferEx,  OSScreenFlipBuffersEx etc.) where the screen memory pointers do not need to be passed to the function.
+I found that it was best to use WHBProcInit() and  WHBLogConsoleInit() to initialise the screen. Some code examples I found included allocating memory for the screens within the program, however I had some odd behaviour with some interaction between the screens I was updating and log console. I therefore found it easier to use the APIs without pointers to screen buffers.
 
 This API fills the entire screen with one colour:
 ```c
