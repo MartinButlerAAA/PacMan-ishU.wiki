@@ -43,7 +43,7 @@ OSSleepTicks can be used to provide a delay. Our Wii U is running at 60Hz TV upd
 The gamepad inputs are easy to process for simple games. The following API header must be included and a variable is needed to receive the gamepad button status:
 
 ```c
-#include <vpad/input.h>    // For the game-pad inputs. </code></pre>
+#include <vpad/input.h>    // For the game-pad inputs.
 VPADStatus status;    // Status returned for the game pad buttons.
 ```
 
