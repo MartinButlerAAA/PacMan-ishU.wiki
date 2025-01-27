@@ -2,7 +2,7 @@
 
 I started with an old Java programming exercise [PacMan-ish](https://github.com/MartinButlerAAA/PacMan-ish), a simple variation of PacMan; which is about right as a first programming exercise for the Wii U. I converted the game to a C console program to build and run under Visual Studio, with text output and keyboard input. I then developed the program for the Wii U, replacing keyboard controls with gamepad controls and replacing text output with graphics using OSScreen.
 
-I found it best to separate the detail of the game into their own code files (Game.c/Game.h), the drawing functionality (Draw.c/Draw.h) and the sound functionality (Sounds.c/Sounds.h). The main program then operating the overall program.
+I found it best to separate the detail of the game into their own code files (Game.c/Game.h), the drawing functionality (Draw.c/Draw.h) and the sound functionality (Sounds.c/Sounds.h).
 
 # HOME Button
 
