@@ -47,7 +47,7 @@ The gamepad inputs are easy to process for simple games. The following API heade
 
 ```c
 #include <vpad/input.h>    // For the game-pad inputs. </code></pre>
-VPADStatus status;    // Status returned for the game pad buttons to get ZL for game start.
+VPADStatus status;    // Status returned for the game pad buttons.
 ```
 
 The following line reads the status. The NULL parameter is an error parameter. However, I found for a simple game this was not needed. The input.h header file includes masks for the different buttons. The example below is to check is the ZL button has been pressed. RESPOND TO BUTTON is then whatever action the program needs to take.
