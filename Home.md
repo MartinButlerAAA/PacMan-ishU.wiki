@@ -4,4 +4,4 @@ Our old Wii U hadn’t had much use since we got a Switch nearly 7 years ago. My
 
 There is an initial [tutorial](https://github.com/yawut/ProgrammingOnTheU) which is great as far as it goes. The Wii U API is described in [wut: Wii U Toolchain](https://wut.devkitpro.org/), but the documentation doesn’t really give examples or explain how to use the API. There are number of apps written for the Wii U most with source code ([Homebrew App Store](https://hb-app.store/wiiu)), which are very useful, but it is quite hard to work through these to understand the API.
 
-Next page https://github.com/MartinButlerAAA/PacMan-ishU/wiki/
+Next page [Building the software](https://github.com/MartinButlerAAA/PacMan-ishU/wiki/Building-the-software)
