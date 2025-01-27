@@ -38,10 +38,13 @@ int main(int argc, char** argv)
 </code></pre>
 
 The main program can be controlled with a state machine, and a round robin to call the different parts of the game. I think other threads can be spawned, but this isn’t needed for a simple retro game. Notes from other users suggest that the value returned when the software closes does not matter, so I have returned 0.
+
 OSSleepTicks can be used to provide a delay. Our Wii U is running at 60Hz TV update, which works out at just under 17ms. It is therefore probably pointless to run the main loop any more quickly.
-Gamepad 
+
+# Gamepad 
+
 The gamepad inputs are easy to process for simple games. The following API header must be included.
-#include <vpad/input.h>						// For the game-pad inputs.
+<pre><code>#include <vpad/input.h>    // For the game-pad inputs. </code></pre>
 A variable is needed to receive the gamepad button status:
 VPADStatus status;	// Status returned for the game pad buttons to get ZL for game start.
 The following line reads the status. The NULL parameter is an error parameter. However, I found for a simple game this was not needed:
