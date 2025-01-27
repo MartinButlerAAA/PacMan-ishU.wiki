@@ -43,17 +43,18 @@ OSSleepTicks can be used to provide a delay. Our Wii U is running at 60Hz TV upd
 
 # Gamepad 
 
-The gamepad inputs are easy to process for simple games. The following API header must be included.
+The gamepad inputs are easy to process for simple games. The following API header must be included and a variable is needed to receive the gamepad button status:
+
 ```c
 #include <vpad/input.h>    // For the game-pad inputs. </code></pre>
-A variable is needed to receive the gamepad button status:
-VPADStatus status;	// Status returned for the game pad buttons to get ZL for game start.
+VPADStatus status;    // Status returned for the game pad buttons to get ZL for game start.
 ```
-The following line reads the status. The NULL parameter is an error parameter. However, I found for a simple game this was not needed:
+
+The following line reads the status. The NULL parameter is an error parameter. However, I found for a simple game this was not needed. The input.h header file includes masks for the different buttons. The example below is to check is the ZL button has been pressed. RESPOND TO BUTTON is then whatever action the program needs to take.
+
 ```c
-VPADRead(VPAD_CHAN_0, &status, 1, NULL);			// Get the VPAD button last pressed.
-The input.h header file includes masks for the different buttons. The example below is to check is the ZL button has been pressed. RESPOND TO BUTTON is then whatever action the program needs to take.
-if  (status.trigger & VPAD_BUTTON_ZL) 			// Check specific button.
+VPADRead(VPAD_CHAN_0, &status, 1, NULL);    // Get the VPAD button last pressed.
+if  (status.trigger & VPAD_BUTTON_ZL)    // Check specific button.
 { 
 RESPOND TO BUTTON 
 }
