@@ -20,14 +20,11 @@ int main(int argc, char** argv)
     WHBProcInit();
     WHBLogConsoleInit();    // Console Init gets the display to operate correctly so keep in the build.
 
-    // There must be a main loop on WHBProc running, for the program to correctly operate with the home button.
-    // Home pauses this loop and continues if resume is selected. There must therefore be one main loop of 
-    // processing in the main program.
     while (WHBProcIsRunning())
     {
         THE MAIN PROGRAM MUST GO HERE
 
-        OSSleepTicks(OSMillisecondsToTicks(17));    // Allow time to for OS.
+        OSSleepTicks(OSMillisecondsToTicks(17));    // Allow time for OS.
     }
 
     // If we get out of the program clean up and exit.
