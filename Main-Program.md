@@ -13,7 +13,7 @@ The main program must have as a minimum the following API header files included,
 #include <coreinit/thread.h>	// For Sleep.
 #include <whb/proc.h>	// For the main loop and for the home button to work correctly.
 #include <whb/log.h>	// Using the console logging features sets up the screen output.
-#include <whb/log_console.h>	// Found this is needed for the display to work properly.'
+#include <whb/log_console.h>	// Found this is needed for the display to work properly.
 int main(int argc, char** argv)
 {
     // This is the main process and must be in the program at the start for the home button to operate correctly.
