@@ -6,4 +6,4 @@ I have produced a Build.bat file which avoids having to open a cmd window to run
 
 The source code must be in the /Source folder. 
 
-Next page 
+Next page [Main Program](https://github.com/MartinButlerAAA/PacMan-ishU/wiki/Main-Program)
