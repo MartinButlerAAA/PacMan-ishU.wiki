@@ -59,3 +59,5 @@ if  (status.trigger & VPAD_BUTTON_ZL)    // Check specific button.
 RESPOND TO BUTTON 
 }
 ```
+
+Next page [Screen Output](https://github.com/MartinButlerAAA/PacMan-ishU/wiki/Screen-Output)
