@@ -1,6 +1,6 @@
 # OSScreen
 
-I found that it was best to use WHBProcInit() and  WHBLogConsoleInit() to initialise the screen. Some code examples I found included allocating memory for the screens within the program, however I had some odd behaviour with some interaction between the screens I was updating and log console. I therefore found it easier to use the APIs without pointers to screen buffers.
+I found that it was best to use WHBProcInit() and  WHBLogConsoleInit() to initialise the screen. Some code examples included allocating memory for the screens within the program; however I had some odd behaviour with interaction between the screens I was updating and log console. I therefore found it easier to use the APIs without pointers to screen buffers.
 
 This API fills the entire screen with one colour:
 ```c
@@ -9,15 +9,15 @@ screen		selects screen to use (SCREEN_TV or SCREEN_DRC).
 0xRRGGBBxx	is the 24-bit red, green blue colour, xx being unused padding.
 ```
 
-The OSScreen interface has two screen buffers. One being updated in the background and the other being displayed. This API swaps the buffers so that the new screen is displayed (used once screen update is complete).
+The OSScreen interface has two screen buffers. One being updated in the background and the other being displayed. This API swaps the buffers, so that the new screen is displayed.
 ```c
 OSScreenFlipBuffersEx(screen)	where:
 screen		selects screen to use (SCREEN_TV or SCREEN_DRC).
 ```
 
-I found it looked cleanest if any text is sent to the gamepad (SCREEN_DRC) and the TV is (SCREEN_TV) is used for the game graphics. The x and y parameters for the OSScreenPutFontEx(SCREEN_DRC, x,  y, "some text") API count in characters not pixels. I found it best to not use the top row (y = 0); I found there was some flickering in the top left corner of the TV display, if the top row of the gamepad screen was used. The OSScreen interface does not seem to include a way to change the colour of text, it is always white. 
+I found it looked best if any text is sent to the gamepad (SCREEN_DRC) and the TV (SCREEN_TV) is used for the game graphics. The x and y parameters for the OSScreenPutFontEx(SCREEN_DRC, x,  y, "some text") API count in characters not pixels. I found it best to not use the top row (y = 0); I found there was some flickering in the top left corner of the TV display, if the top row of the gamepad screen was used. The OSScreen interface does not seem to include a way to change the text colour from white.
 
-The OSScreenPutFontEx API is more limited that printf; any parameters to be displayed must be put into a string variable, before being displayed.
+The OSScreenPutFontEx API is more limited that printf; any parameters to be displayed must be put into a string variable first.
 
 There is an API for putting a pixel on the screen:
 ```c
@@ -30,7 +30,7 @@ y 		is the y coordinate (0 to 720) (note 0 is at the top of the screen).
 
 # Draw
 
-As the above is the only API for graphics, it must be used to draw all details. I therefore produce Draw.c code with the function drawLine (x1, y1, x2, y2, colour) to allow lines to be drawn, and the more useful drawImage:
+As the above is the only API for graphics, I produced the code Draw.c. With the function drawLine (x1, y1, x2, y2, colour) to allow lines to be drawn, and the more useful drawImage:
 
 ```c
 bool drawImage(ImageP,  x, y, direction) 	where:
