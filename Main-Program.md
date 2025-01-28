@@ -38,14 +38,14 @@ OSSleepTicks should be used for a delay to run the game at the right speed. A de
 
 # Gamepad 
 
-The gamepad inputs are easy to process for simple games. The following API header must be included and a variable is needed to receive the gamepad button status:
+The gamepad button inputs are easy to process. The following API header is needed, along with a variable to receive the gamepad button status:
 
 ```c
 #include <vpad/input.h>    // For the game-pad inputs.
 VPADStatus status;    // Status returned for the game pad buttons.
 ```
 
-The following lines reads the status. The NULL parameter is an error parameter, which I found wasn't needed for a simple game. The input.h header file includes masks for the different buttons. The example below is to check is the ZL button has been pressed. 'RESPOND TO BUTTON' is then whatever action the program needs to take.
+The NULL parameter is an error parameter, which I found wasn't needed for a simple game. The \devkitPro\wut\include\vpad\input.h file includes masks for the different buttons. The example below is to check if the ZL button has been pressed. 'RESPOND TO BUTTON' is then whatever action the program needs to take.
 
 ```c
 VPADRead(VPAD_CHAN_0, &status, 1, NULL);    // Get the VPAD button last pressed.
