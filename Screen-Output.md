@@ -34,7 +34,7 @@ y 		is the y coordinate (0 to 720) (note 0 is at the top of the screen).
 
 # Draw
 
-As the above is the only graphics API, I produced the code Draw.c. With the function drawLine (x1, y1, x2, y2, colour) to allow lines to be drawn, and the more useful drawImage:
+As the above is the only graphics API, I produced Draw.c. With the function drawLine(x1, y1, x2, y2, colour), and the more useful drawImage:
 
 ```c
 bool drawImage(ImageP,  x, y, direction) 	where:
