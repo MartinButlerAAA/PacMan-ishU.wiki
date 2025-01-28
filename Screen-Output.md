@@ -1,6 +1,6 @@
 # OSScreen
 
-I found that it was best to use WHBProcInit() and  WHBLogConsoleInit() to initialise the screen. Some code examples included allocating memory for the screens within the program; however I had some odd behaviour with interaction between the screens I was updating and log console. I therefore found it easier to use the APIs without pointers to screen buffers.
+I found it best to use WHBProcInit() and  WHBLogConsoleInit() to initialise the screen. Some app store code included screen memory allocation; however I had some interaction between the screens I was updating and log console. I therefore found it easier to use the APIs without screen buffer pointers, and rely on whb/log_console.h to set up the screens.
 
 This API fills the entire screen with one colour:
 ```c
@@ -15,9 +15,11 @@ OSScreenFlipBuffersEx(screen)	where:
 screen		selects screen to use (SCREEN_TV or SCREEN_DRC).
 ```
 
-I found it looked best if any text is sent to the gamepad (SCREEN_DRC) and the TV (SCREEN_TV) is used for the game graphics. The x and y parameters for the OSScreenPutFontEx(SCREEN_DRC, x,  y, "some text") API count in characters not pixels. I found it best to not use the top row (y = 0); I found there was some flickering in the top left corner of the TV display, if the top row of the gamepad screen was used. The OSScreen interface does not seem to include a way to change the text colour from white.
+I got best results sending all text to the gamepad (SCREEN_DRC) and all game graphics to the the TV (SCREEN_TV). The x and y parameters for the OSScreenPutFontEx(SCREEN_DRC, x,  y, "some text") API, count in characters not pixels. The OSScreen interface does not seem to include a way to change the text colour from white.
 
-The OSScreenPutFontEx API is more limited that printf; any parameters to be displayed must be put into a string variable first.
+I found it best to not use the top row on the gamepad (y = 0); I got some flickering in the top left corner of the TV display, if it was used. 
+
+The OSScreenPutFontEx API is more limited than printf; any parameters to be displayed must be put into a string variable first.
 
 There is an API for putting a pixel on the screen:
 ```c
