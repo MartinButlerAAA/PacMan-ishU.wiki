@@ -40,6 +40,8 @@ ImageP	is the name of the 2-dimensional array of the image pixel colours.
 x 		is the x coordinate (0 to 1280 - SQX) of the top left corner of the image. 
 y 		is the y coordinate (0 to 720 - SQY) of the top left corner of the image.
 direction	is UP, DOWN, LEFT, RIGHT (or 0 for default to right).
+
+return true if image drawn, false if image x and y were off the screen.
 ```
 
 All of the images used to draw the PacMan-ish screen are 32-bit x 32-bit. The size being set by constants SQX and SQY in the Draw.h file. The direction parameter allows PacMan to face in the direction of movement.
