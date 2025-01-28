@@ -20,4 +20,6 @@ Sounds.c includes axFrameCallback(). This is a function called periodically by t
 * AXSetVoiceOffsets(voice pointer, &voiceOffsets), is used to pass in the voice settings to the voice.
 
 The data array names are in the SoundDatah file. The array sizes are in the individual sound header files, for example BiteWave in /Source/Sounds/Bite.wav.h. The sounds used can therefore be changed by adding different header files and updating the endOffset to match the array size.
+
+I hope my notes help.
  
