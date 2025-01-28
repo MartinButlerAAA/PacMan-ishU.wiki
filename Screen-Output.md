@@ -15,7 +15,7 @@ OSScreenFlipBuffersEx(screen)	where:
 screen		selects screen to use (SCREEN_TV or SCREEN_DRC).
 ```
 
-I got best results with all text on the gamepad (SCREEN_DRC) and all game graphics on the TV (SCREEN_TV). The x and y parameters for the OSScreenPutFontEx(SCREEN_DRC, x,  y, "some text") API, count in characters not pixels. I haven't found an API to change the text coulour.
+I got best results with all text on the gamepad (SCREEN_DRC) and all game graphics on the TV (SCREEN_TV). The x and y parameters for the OSScreenPutFontEx(SCREEN_DRC, x,  y, "some text") API, count in characters not pixels. I haven't found an API to change text colour.
 
 It is best not to put text on the top row of the gamepad (y = 0); I got some flickering in the top left corner of the TV display, when I tried it. 
 
