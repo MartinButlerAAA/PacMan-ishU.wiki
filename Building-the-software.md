@@ -2,7 +2,7 @@ I’m using the makefile from the ‘Hello World’ program my son used (sorry I
 
 The icon.png file is in the /meta folder. The icon can be edited with any suitable tool (e.g. Microsoft Paint), and will be displayed in the Wii U menu and when the program is started. 
 
-I have produced a Build.bat file which avoids having to open a cmd window to run make.
+I have produced a Build.bat file to run make.
 
 The C source code must be in the /Source folder. 
 
