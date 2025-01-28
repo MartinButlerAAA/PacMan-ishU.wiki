@@ -1,5 +1,7 @@
 # OSScreen
 
+The OSScreen API is in the coreinit/screen.h file.
+
 I found it best to use WHBProcInit() and WHBLogConsoleInit() to initialise the screens, rather than allocate my own buffers. There are APIs to set up screen buffers (OSScreenGetBufferSizeEx and OSScreenSetBufferEx). When I tried these I got some display problems, which I put down to an interaction with the Log Console buffers.
 
 This API fills the entire screen with one colour:
