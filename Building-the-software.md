@@ -4,6 +4,6 @@ The icon.png file is in the /meta folder. The icon can be edited with any suitab
 
 I have produced a Build.bat file which avoids having to open a cmd window to run make.
 
-The source code must be in the /Source folder. 
+The C source code must be in the /Source folder. 
 
 Next page [Main Program](https://github.com/MartinButlerAAA/PacMan-ishU/wiki/Main-Program)
