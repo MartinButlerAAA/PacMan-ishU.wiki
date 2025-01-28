@@ -1,4 +1,4 @@
-Once the game was working, I decided to add sound. I used [LiveSynthesisU](https://github.com/ashquarky/LiveSynthesisU) as an example. However, I wanted to use sounds that I had found on the internet, rather than just fixed tones. I wrote a tool to convert .wav files into arrays within .h files (see [ProcessWav](https://github.com/MartinButlerAAA/ProcessWav)). This allows all sound to be built into the binary, rather than loading on start-up. The tool also changes the 8-bit data from the .wav unsigned format, to the Wii U signed format.
+Once the game was working, I decided to add sound. I used [LiveSynthesisU](https://github.com/ashquarky/LiveSynthesisU) as an example. However, I wanted to use sounds that I had found on the internet, rather than just fixed tones. I wrote a tool to convert .wav files into arrays within .h files (see [ProcessWav](https://github.com/MartinButlerAAA/ProcessWav)). This allows all sound to be built into the program, to produce a self contained binary. The tool also converts from the .wav unsigned 8-bit format to the Wii U signed format.
 
 I don’t fully understand the API, but the code now works. Sounds.c has three functions for use by the game:
 * setupSounds(), performs all necessary sndcore2 initialisation.
@@ -17,6 +17,7 @@ Sounds.c includes axFrameCallback(). This is a function called periodically by t
 * voiceOffsets.loopOffset, set to 0 for the start of the data.
 * voiceOffsets.endOffset, set to the length of the sound data array – 1.
 * voiceOffsets.data, an unsigned char pointer to the sound data array.
-* AXSetVoiceOffsets(voice pointer, &voiceOffsets),is used to pass in the voice settings to the voice.
+* AXSetVoiceOffsets(voice pointer, &voiceOffsets), is used to pass in the voice settings to the voice.
 
-The data array names are in the SoundDatah file. The array sizes are in the individual sound header files, for example BiteWave in /Source/Sounds/Bite.wav.h. The sounds used can therefore be changed by adding different header files and updating the endOffset to match the array size. 
+The data array names are in the SoundDatah file. The array sizes are in the individual sound header files, for example BiteWave in /Source/Sounds/Bite.wav.h. The sounds used can therefore be changed by adding different header files and updating the endOffset to match the array size.
+ 
