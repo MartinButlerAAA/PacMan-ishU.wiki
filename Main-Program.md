@@ -4,7 +4,7 @@ I started with an old Java programming exercise [PacMan-ish](https://github.com/
 
 # HOME Button
 
-The following is the minimum code for a program to build, run and exit correctly with the 'HOME' button. The main operation of the program must be inside the ‘while (WHBProcIsRunning())’ loop. This is the loop that is interrupted by pressing the ‘HOME’ button, and this is where processing will continue if ‘RESUME’ is selected. I found changing this approach often meant I had to switch off the Wii U to get out of the program.
+The following is the minimum code for a program to build, run and exit correctly with the 'HOME' button. The main operation of the program must be inside the ‘while (WHBProcIsRunning())’ loop. This is the loop that is interrupted by pressing the ‘HOME’ button, and this is where processing will continue if ‘RESUME’ is selected. I found changing this meant I had to switch off the Wii U, to get out of the program.
 
 ```c
 #include <coreinit/screen.h>	// For OSScreen.
