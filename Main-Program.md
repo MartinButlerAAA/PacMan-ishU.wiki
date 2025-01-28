@@ -32,9 +32,9 @@ int main(int argc, char** argv)
 }
 ```
 
-The main program can be controlled with a state machine, and a round robin to call the different parts of the game. I think other threads can be spawned, but this isn’t needed for a simple retro game. Notes from other users suggest that the value returned when the software closes does not matter, so I have returned 0.
+The main program can be implemented as a state machine, with a round robin calling the different parts of the game. I think threads can be spawned, but this isn’t needed for a simple retro game. Notes from other users suggest the value returned doesn't matter, so I have returned 0.
 
-OSSleepTicks can be used to provide a delay. Our Wii U is running at 60Hz TV update, which works out at just under 17ms. It is therefore probably pointless to run the main loop any more quickly.
+OSSleepTicks should be used for a delay to run the game at the right speed. A delay of 17ms relates to the TV update rate of 60Hz.
 
 # Gamepad 
 
